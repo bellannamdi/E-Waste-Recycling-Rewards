@@ -1,0 +1,11 @@
+[project]
+name = "recycling"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.e-waste]
+path = "contracts/e-waste.clar"
+depends_on = []
